@@ -1,0 +1,10 @@
+[workspace]
+authors = ["PAYMAL Tanguy <tanguy.paymal@etu.univ-grenoble-alpes.fr>;  Baumier pierre-emmanuel <pierre-emmanuel.baumier@etu.univ-grenoble-alpes.fr>"]
+channels = ['conda-forge']
+name = "project-hmp2-CD"
+platforms = ['linux-64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
