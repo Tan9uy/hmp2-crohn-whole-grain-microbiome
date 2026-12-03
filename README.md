@@ -32,7 +32,7 @@ ls -lh "${OUTPUT_DIR}/taxonomic_profiles_3.tsv.gz" "${OUTPUT_DIR}/hmp2_metadata_
 
 ```
 
-If the links are broken, the two files can be downloaded manually and put the in the `data/raw folder`:
+If the links are broken, the two files can be downloaded manually and saved in the `data/raw` folder:
 
 - [metadata file](https://ibdmdb.org/results)
 - [Metatranscriptomics(](https://www.ibdmdb.org/downloads/html/products_MGX_2017-08-12.html) (product => Merged Table => taxonomic_profiles_3.tsv.gz)
